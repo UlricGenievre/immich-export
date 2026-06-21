@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  immich-export-dev:
+    image: python:3.11-alpine
+    container_name: immich-export-dev
+    working_dir: /app
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONDONTWRITEBYTECODE=1
+    volumes:
+      # Mount the main script in read-only mode for development
+      - ../immich-export.py:/app/immich-export.py:ro
+      # Mount config file from root
+      - ../config.json:/app/config.json:ro
+      # Mount data export destination directory
+      - ../data:/export
+      # Mount logs destination directory
+      - ../logs:/logs
+    command: python immich-export.py config.json

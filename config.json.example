@@ -1,0 +1,17 @@
+{
+  "immich_url": "http://192.168.1.50:2283/api",
+  "export_dir": "/volume1/immich-export/data",
+  "log_file": "/volume1/immich-export/export.log",
+  "verify_ssl": true,
+  "prune_deleted": true,
+  "users": [
+    {
+      "username": "papa",
+      "api_key": "API_KEY_PAPA"
+    },
+    {
+      "username": "maman",
+      "api_key": "API_KEY_MAMAN"
+    }
+  ]
+}

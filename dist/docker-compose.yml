@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  immich-export:
+    build: .
+    container_name: immich-export
+    volumes:
+      # Mount configuration file (read-only)
+      - ./config.json:/app/config.json:ro
+      # Mount output folder for files
+      - ./data:/export
+      # Mount logs directory
+      - ./logs:/logs

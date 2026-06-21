@@ -1,0 +1,16 @@
+# Fichiers de configuration sensibles (contenant des clés API)
+config.json
+dist/config.json
+
+# Caches et dossiers locaux générés
+data/
+logs/
+
+# Caches de compilation Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers générés automatiquement par make
+dist/immich-export.py
